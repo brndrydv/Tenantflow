@@ -1,0 +1,6 @@
+{
+  "name": "TenantFlow - Multi-Tenant Lifecycle & Orchestration Platform",
+  "description": "Multi-tenant cloud provisioning and lifecycle platform with Temporal workflow orchestration, Docker/Cloud resource management, and audit logging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
